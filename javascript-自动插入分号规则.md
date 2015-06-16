@@ -7,6 +7,17 @@ ECMAScript中行终结符
 ]
 * 正则 \s会匹配空白字符集包含行终结符
 
+###必须使用分号的语句，解析引擎会根据上下文自动插入分号。
+    1、空语句
+    
+    2、变量声明语句
+    var name;
+    var age,name;
+        
+    3、[ break,continue,return,throw ] 
+    
+    4、do-while语句
+
 ###规则一
 语句 [ continue,break,return,throw ] [ 行终结符 ] [ 表达式 ]
     
