@@ -1,4 +1,4 @@
-#规则一
+##规则一
 语句 [ continue,break,return,throw ] [ 没有换行符 ] [ 表达式 ]
     
     function token(){
@@ -7,7 +7,7 @@
         name;
     }
 
-#规则二
+##规则二
 [ 没有换行符 ][ ++,-- ][ 表达式 ]
 
 * 参考 ECMAScript5
