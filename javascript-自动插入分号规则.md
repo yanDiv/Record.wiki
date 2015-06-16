@@ -1,5 +1,5 @@
 ##规则一
-语句 [ continue,break,return,throw ] [ 没有换行符 ] [ 表达式 ]
+语句 [ continue,break,return,throw ] [ 行终结符 ] [ 表达式 ]
     
     function token(){
         var name = '小明';
@@ -8,6 +8,7 @@
     }
 
 ##规则二
-[ 没有换行符 ][ ++,-- ][ 表达式 ]
+[ 行终结符 ][ ++,-- ][ 表达式 ]
 
+    ;++( name = 0 )
 * 参考 ECMAScript5
