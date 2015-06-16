@@ -1,3 +1,5 @@
+ECMAScript中行终结符[ \u000A,\u000d,\u2028,\u2029 ]
+
 ###规则一
 语句 [ continue,break,return,throw ] [ 行终结符 ] [ 表达式 ]
     
